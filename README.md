@@ -1,5 +1,7 @@
 # Tractor AI
 
+[Jump to installation instructions](#installation)
+
 ## About Tractor
 
 Tractor (AKA Upgrade/Shengji/升级) is a popular Chinese trick-taking card game. There are many
